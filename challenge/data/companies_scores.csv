@@ -1,0 +1,31 @@
+company_name,contact_name,contact_role,contact_email_or_phone,confidence_score,source,needs_human_review,reason
+"Cedar Ridge Plumbing LLC","Daniel Ortega",Owner,d.ortega@cedarridgeplumbing.com,85,"mock://registry/ne/cedar-ridge-plumbing, mock://listing/cedar-ridge-plumbing, mock://enrichment/cedar-ridge-plumbing",false,
+"Bayview Auto Repair","Karen Liu",Owner,,55,"mock://registry/wa/bayview-auto-repair, mock://enrichment/bayview-auto-repair",true,below_confidence_threshold
+"Sunbelt Roofing Co",,"Unknown (generic inbox)",,0,"mock://listing/sunbelt-roofing, mock://enrichment/sunbelt-roofing",true,"generic_inbox; below_confidence_threshold"
+"Riverside Print & Sign",,"Unknown (generic inbox)",,0,mock://enrichment/riverside-print-sign,true,"generic_inbox; below_confidence_threshold"
+"Magnolia Family Dental","Dr. Patel",Unknown,,0,mock://listing/magnolia-family-dental,true,below_confidence_threshold
+"Northgate HVAC Services","Thomas Reed","Registered Agent",,20,mock://registry/oh/northgate-hvac,true,"registry_registered_agent; below_confidence_threshold"
+"Pioneer Landscaping Inc","Maria Gomez",President,maria@pioneerlandscaping.com,75,"mock://registry/id/pioneer-landscaping, mock://listing/pioneer-landscaping, mock://enrichment/pioneer-landscaping",false,
+"Harbor Light Electric","Sean Murphy",Owner,,60,"mock://registry/ma/harbor-light-electric, mock://listing/harbor-light-electric",true,below_confidence_threshold
+"Summit Pest Control",,"Unknown (generic inbox)",,0,mock://enrichment/summit-pest-control,true,"generic_inbox; below_confidence_threshold"
+"Greenfield Catering Group","Angela Brooks",Owner,,65,"mock://registry/mo/greenfield-catering, mock://enrichment/greenfield-catering",true,below_confidence_threshold
+"Lakeside Auto Glass",Jeff,Unknown,,15,"mock://listing/lakeside-auto-glass, mock://enrichment/lakeside-auto-glass",true,below_confidence_threshold
+"Ironclad Welding Shop","Robert Kowalski",Owner,bob@ironcladweld.com,75,"mock://registry/pa/ironclad-welding, mock://listing/ironclad-welding, mock://enrichment/ironclad-welding",false,
+"Coastal Breeze Pool Service","Tina Alvarez",Manager,,20,"mock://registry/fl/coastal-breeze-pool, mock://listing/coastal-breeze-pool",true,"conflicting_names; below_confidence_threshold"
+"Redwood Cabinetry",,,,0,,true,no_sources_found
+"Anchor Marine Supply",,"Unknown (generic inbox)",,0,mock://enrichment/anchor-marine,true,"generic_inbox; below_confidence_threshold"
+"Desert Sky Solar",,,,0,,true,no_sources_found
+"Brookside Veterinary Clinic","Dr. Emily Hart",Owner,emily.hart@brooksidevet.com,85,"mock://registry/tn/brookside-vet, mock://listing/brookside-vet, mock://enrichment/brookside-vet",false,
+"Cornerstone Masonry",,,,0,,true,no_sources_found
+"Velvet Thread Tailoring",,,,0,,true,no_sources_found
+"Frontier Towing & Recovery",,,,0,,true,no_sources_found
+"Blue Heron Landscaping",,,,0,,true,no_sources_found
+"Ace Mobile Locksmith",,,,0,,true,no_sources_found
+"Maple Leaf Bakery",,,,0,mock://listing/maple-leaf-bakery,true,"listing_phone_no_name; below_confidence_threshold"
+"Granite Peak Surveying",,,,0,,true,no_sources_found
+"Tidewater Plumbing & Heating","George Whitfield",Owner,,65,"mock://registry/va/tidewater-plumbing, mock://enrichment/tidewater-plumbing",true,below_confidence_threshold
+"Sierra Vista Auto Body",,,,0,,true,no_sources_found
+"Hometown Hardware Co",,"Unknown (generic inbox)",,0,mock://enrichment/hometown-hardware,true,"generic_inbox; below_confidence_threshold"
+"Evergreen Tree Care",,,,0,,true,no_sources_found
+"Liberty Sign & Awning",,,,0,,true,no_sources_found
+"Crescent Moon Cafe",,,,0,,true,no_sources_found
